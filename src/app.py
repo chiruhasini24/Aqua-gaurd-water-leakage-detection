@@ -3,7 +3,7 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 MODEL_PATH = ROOT / "models" / "leakage_model.joblib"
 FEATURES = ["flow_rate_lpm", "pressure_bar", "previous_flow_rate_lpm",
             "usage_duration_min", "hour", "day_of_week"]
